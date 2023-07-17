@@ -1,0 +1,9 @@
+When you see warning lub error:  Expected line ending for file is LF(\n), but CRLF(\r\n) is detected, You use this code in your terminal:
+
+git config core.autocrlf false
+
+git rm --cached -r .
+
+git reset --hard
+
+This usually happens when the project is created on UNIX based system & then used on a windows system because both have different line endings.
