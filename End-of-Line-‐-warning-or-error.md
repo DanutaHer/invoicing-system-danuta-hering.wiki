@@ -9,4 +9,3 @@ git reset --hard
 This usually happens when the project is created on UNIX based system & then used on a Windows system because both have different line endings.
 
 [stackoverflow](https://stackoverflow.com/questions/49197652/expected-linebreaks-to-be-lf-but-found-crlf)
-[[stackoverflow | https://stackoverflow.com/questions/49197652/expected-linebreaks-to-be-lf-but-found-crlf ]]
