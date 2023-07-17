@@ -6,4 +6,4 @@ git rm --cached -r .
 
 git reset --hard
 
-This usually happens when the project is created on UNIX based system & then used on a windows system because both have different line endings.
+This usually happens when the project is created on UNIX based system & then used on a Windows system because both have different line endings.
