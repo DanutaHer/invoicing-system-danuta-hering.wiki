@@ -1,6 +1,4 @@
-Aby użyć adnotacji @Slf4j należy mieć zainstalowanego Lombok w projekcie. 
-
-@Slf4j - przykład użycia: 
+Aby użyć adnotacji @Slf4j należy mieć zainstalowanego Lombok w projekcie - przykład użycia: 
 
 @Configuration
 @Slf4j
@@ -16,7 +14,7 @@ log.info("DatabaseLocation:" + DATABASE_LOCATION);
 Używamy przed metodą, wewnątrz metody, poza metodą.
 
 
-Logger logger - przykład użycia: 
+Użycie klasy Logger logger - przykład użycia: 
 
 public class DatabaseConfiguration {
 
