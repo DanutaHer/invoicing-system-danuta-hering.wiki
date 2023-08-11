@@ -16,3 +16,6 @@ Generowanie konstruktorów:
 > Budowniczny jest idealnym lekiem na wyżej opisany problem, a dodatkowo bardzo ułatwia korzystanie np. z zewnętrznego API, gdy dostawca biblioteki praktycznie prowadzi “za rękę” programistę. Warto zajrzeć na [jedno z zadań konkursu “Najlepszy Java Developer”](https://1024kb.pl/najlepszy-java-developer/budowniczy/) i repozytorium z rozwiązaniem – jest tam podany przykład, jak można zbudować API przyjemne w użyciu za pomocą wzorca budowniczego.
 
 > Wracając do tematu, użycie adnotacji @Builder jest również proste jak użycie wszystkich poprzednich adnotacji. Jedyne co potrzebujemy to klasy oraz dodania nad nią adnotacji @Builder.
+
+
+https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/
