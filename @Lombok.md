@@ -20,4 +20,5 @@ Generowanie konstruktorów:
 
 ***
 [Więcej informacji o adnotacjach Lombok](https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/)
+[Jeszcze więcej informacji o adnotacjach Lombok](https://nullpointerexception.pl/lombok-dobre-i-slabe-strony/)
 ***
