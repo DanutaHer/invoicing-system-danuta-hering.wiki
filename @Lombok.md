@@ -1,6 +1,6 @@
 Generowanie konstruktorów: 
 
-  *   @NoArgsConstructor 
+    @NoArgsConstructor 
 > Odpowiedzialny za wygenerowanie konstruktora bezargumentowego. Warto zwrócić uwagę, że jeśli mamy choć jedno pole final bez domyślnej wartości to użycie @NoArgsConstructor nie będzie możliwe (wynika to stricte z języka Java). Jeśli w takim przypadku koniecznie potrzebujesz konstruktora bezargumentowego to musisz go stworzyć sam.
 
 
@@ -17,5 +17,5 @@ Generowanie konstruktorów:
 
 > Wracając do tematu, użycie adnotacji @Builder jest również proste jak użycie wszystkich poprzednich adnotacji. Jedyne co potrzebujemy to klasy oraz dodania nad nią adnotacji @Builder.
 
-
-https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/
+Więcej informacji: 
+'https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/'
