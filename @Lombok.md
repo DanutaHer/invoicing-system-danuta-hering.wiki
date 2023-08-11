@@ -17,5 +17,7 @@ Generowanie konstruktorów:
 
 > Wracając do tematu, użycie adnotacji @Builder jest również proste jak użycie wszystkich poprzednich adnotacji. Jedyne co potrzebujemy to klasy oraz dodania nad nią adnotacji @Builder.
 
+[Więcej informacji o adnotacjach Lombok](https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/)
+
 Więcej informacji: 
-'https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/'
+'``https://1024kb.pl/nauka-java/lombok-czyli-generowanie-kodu-java/``'
