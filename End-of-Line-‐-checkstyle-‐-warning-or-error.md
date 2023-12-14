@@ -1,4 +1,4 @@
-``**For Windows users enter:**``
+**For Windows users enter:**
 
 git config --global core.autocrlf true
 
