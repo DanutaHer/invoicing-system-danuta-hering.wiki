@@ -1,3 +1,5 @@
+Configure autocrlf
+Next, we set core.autocrlf (autocrlf stands for auto carriage return line feed). Different systems handle line endings and line breaks differently. If you open a file created on another operating system and do not have this config option set, Git will think you made changes to the file based on the way your operating system handles the line endings.
 **For Windows users enter:**
 
 git config --global core.autocrlf true
