@@ -1,3 +1,11 @@
+**For Windows users enter:**
+
+git config --global core.autocrlf true
+
+**For Mac or Linux users enter:**
+
+git config --global core.autocrlf input
+
 When you see warning lub error:  Expected line ending for file is LF(\n), but CRLF(\r\n) is detected, You use this code in your terminal:
 
 git config core.autocrlf false
